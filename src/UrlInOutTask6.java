@@ -6,7 +6,7 @@ import java.net.URL;
 public class UrlInOutTask6 {
     public static void main(String[] args) throws IOException {
 
-        // URL from your PDF
+        
         URL url = new URL("https://ewib.nbp.pl/plewibnra?dokNazwa=plewibnra.txt");
 
         BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(System.in));
@@ -23,10 +23,7 @@ public class UrlInOutTask6 {
 
             while ((line = br.readLine()) != null) {
 
-                // Example line format:
-                // 101 NARODOWY BANK POLSKI
-                // 102 PKO BP
-                // etc.
+               
 
                 String[] words = line.split("\\s+", 2);
 
